@@ -15,10 +15,11 @@
 
 nombre = input("Nombre del trabajador: ")
 sueldo = float(input("Sueldo mensual: "))
-mesTrabajado = int(input("Cantidad de meses trabajados: "))
+meses_trabajados = int(input("Cantidad de meses trabajados: "))
 
-total = sueldo * mesTrabajado
+total = sueldo * meses_trabajados
 
 print(
-    f"El trabajador {nombre} con sueldo mensual de {sueldo} ha ganado {total:.2f} por los {mesTrabajado} meses de trabajo."
+    f"El trabajador {nombre} con sueldo mensual de {sueldo:.2f}"
+    f"ha ganado {total:.2f} por los {meses_trabajados} meses de trabajo."
 )
